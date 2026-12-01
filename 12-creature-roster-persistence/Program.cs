@@ -1,3 +1,5 @@
+using static Creature;
+
 string path = "creatures.txt";
 
 List<Creature> creatures = new List<Creature>
@@ -6,7 +8,9 @@ List<Creature> creatures = new List<Creature>
     new Creature("Kip", "Dust Eel", 18),
     new Creature("Senn", "Cloud Moth", 41)
 };
+Console.WriteLine(Savedinfo);
 
+File.WriteAllText(Savedinfo);
 // TODO: Konverter objektene til linjer og skriv dem til fil.
 // TODO: Les filen.
 // TODO: Rekonstruer gyldige Creature-objekter i en ny liste.
