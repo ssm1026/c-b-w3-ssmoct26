@@ -10,5 +10,13 @@ public class Creature
         Species = species;
         Energy = energy;
     }
+
+    public override string ToString()
+        {
+            return $"{Name}|{Species}|{Energy}";
+        }
+    }
     // TODO: Det er valgfritt om konvertering/parsing legges her
-}
+
+
+

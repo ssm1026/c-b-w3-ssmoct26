@@ -31,3 +31,5 @@ foreach (string line in lines)
 
     newcreatures.Add(newcreature);
 }
+
+Console.WriteLine(string.Join(Environment.NewLine, newcreatures));
